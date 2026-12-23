@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/icon.png" width="128" alt="Q"></p>
 
 <h1 align="center">Q</h1>
-<p align="center">A small, expression-oriented programming language, written in Rust.</p>
+<p align="center">A small, expression-oriented, open source programming language, written in Rust.</p>
 
 <p align="center"><img src="promo.gif" width="800" alt="Tour of the Q website and documentation"></p>
 
@@ -27,4 +27,6 @@
 - The HTTP server handles one request at a time.
 - Packages can be installed from a local folder only.
 
-The source code lives in a private repository; this repository presents the project.
+## License
+
+Q is an open source project under the MIT License.
